@@ -18,7 +18,7 @@ for (i = 0; i < convert_getData_array.length; i++){
 }
 
 if(AlreadyExists){
-    window.location.href = 'file:///D:/batch%2018/javascript/assignment/signup_login_with_localStorage/login_file/izhar-portfolio-master/izhar-portfolio-master/izharportfolio.html'
+    window.location.href = 'https://izharshams.github.io/service.com/service.html'
 }
 else{
    Swal.fire({
